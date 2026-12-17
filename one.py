@@ -1,3 +1,7 @@
+"""------Name: Chetana Sahu-------
+---------ERP: RU-26-01354---------
+---------Class: BCA 1'C'----------"""
+
 import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
